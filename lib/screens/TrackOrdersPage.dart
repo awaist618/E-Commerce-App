@@ -120,7 +120,7 @@ class TrackOrdersPage extends StatelessWidget {
                           _buildTrackerRow("Order Placed", true, isDark),
                           _buildTrackerRow("Payment: $payStatus", payStatus == 'Verified', isDark, 
                             isError: payStatus == 'Rejected', 
-                            trailing: payStatus == 'Rejected' ? Text(rejectReason ?? "Invalid Screenshot", style: const TextStyle(color: Colors.red, fontSize: 10)) : null
+                            trailing: payStatus == 'Rejected' ? Text(rejectReason ?? "Payment Rejected", style: const TextStyle(color: Colors.red, fontSize: 10)) : null
                           ),
                           _buildTrackerRow("Accepted by Admin", data['status'] == 'Accepted', isDark),
                           _buildTrackerRow("Out for Delivery", orderStatus == 'Confirmed', isDark, isLast: true),

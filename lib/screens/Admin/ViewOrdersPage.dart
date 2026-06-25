@@ -161,7 +161,7 @@ class _ViewOrdersPageState extends State<ViewOrdersPage> {
                                   Text("Rs. ${isSuperAdmin ? data['totalAmount'] : totalForAdmin}", style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: Colors.blueAccent)),
                                 ],
                               ),
-                              if (isSuperAdmin && data['paymentScreenshot'] != null) ...[
+                              if (isSuperAdmin && data['paymentScreenshot'] != null && data['paymentScreenshot'] != "") ...[
                                 const SizedBox(height: 20),
                                 OutlinedButton.icon(
                                   onPressed: () => _showImageDialog(context, data['paymentScreenshot']),

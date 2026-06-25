@@ -65,10 +65,6 @@ class _CheckoutPageState extends State<CheckoutPage> {
       return;
     }
 
-    if (_paymentMethod == "Online Payment" && _paymentScreenshot == null) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text("Please upload payment screenshot"), backgroundColor: Colors.orange));
-      return;
-    }
 
     if (_formKey.currentState!.validate()) {
       setState(() => _isLoading = true);
@@ -203,7 +199,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                                   Text("Payment Number will be provided by Admin", style: TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)),
                                   Text("(JazzCash - Admin)", style: TextStyle(color: Colors.white, fontSize: 14)),
                                   SizedBox(height: 15),
-                                  Text("Take a screenshot after payment and upload it below.", style: TextStyle(color: Colors.white, fontSize: 12, fontStyle: FontStyle.italic)),
+                                  Text("Take a screenshot after payment and upload it below (Optional).", style: TextStyle(color: Colors.white, fontSize: 12, fontStyle: FontStyle.italic)),
                                 ],
                               ),
                             ),
@@ -218,7 +214,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
                             _buildField(_addressController, "Full Address", Icons.location_on, maxLines: 2),
                             
                             const SizedBox(height: 30),
-                            const Text("Payment Screenshot", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+                            const Text("Payment Screenshot (Optional)", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                             const SizedBox(height: 15),
                             GestureDetector(
                               onTap: _pickScreenshot,
@@ -287,7 +283,7 @@ class _CheckoutPageState extends State<CheckoutPage> {
             ),
           TutorialOverlay(
             step: 24,
-            text: "Final Step! Fill your delivery info, upload your JazzCash receipt, and click 'PLACE ORDER NOW' to finish. Welcome to the family!",
+            text: "Final Step! Fill your delivery info, upload your JazzCash receipt (if available), and click 'PLACE ORDER NOW' to finish. Welcome to the family!",
             alignment: Alignment.topCenter,
             pointerOffset: Offset(size.width / 2, size.height - 80),
           ),

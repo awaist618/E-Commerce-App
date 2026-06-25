@@ -191,15 +191,17 @@ class _AdminDashboardState extends State<AdminDashboard> {
                     children: [
                       const Text("Quick Insights", style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, letterSpacing: 0.5)),
                       const SizedBox(height: 16),
-                      GridView.count(
+                      GridView(
                         key: _statsKey,
                         shrinkWrap: true,
                         padding: EdgeInsets.zero,
                         physics: const NeverScrollableScrollPhysics(),
-                        crossAxisCount: 2,
-                        crossAxisSpacing: 16,
-                        mainAxisSpacing: 16,
-                        childAspectRatio: 1.2,
+                        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                          crossAxisCount: 2,
+                          crossAxisSpacing: 16,
+                          mainAxisSpacing: 16,
+                          mainAxisExtent: 120,
+                        ),
                         children: [
                           _buildStatTile("Products", _productsStream, Icons.inventory_2_rounded, Colors.orange),
                           _buildStatTile("Customers", _usersStream, Icons.people_alt_rounded, Colors.green),
@@ -291,10 +293,16 @@ class _AdminDashboardState extends State<AdminDashboard> {
                 stream: stream,
                 builder: (context, snapshot) {
                   String val = snapshot.hasData ? snapshot.data!.docs.length.toString() : "0";
-                  return Text(val, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900));
+                  return FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(val, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900)),
+                  );
                 },
               ),
-              Text(label, style: const TextStyle(color: Colors.grey, fontSize: 12, fontWeight: FontWeight.w500)),
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(label, style: const TextStyle(color: Colors.grey, fontSize: 12, fontWeight: FontWeight.w500)),
+              ),
             ],
           ),
         ],

@@ -525,20 +525,27 @@ class _HomePageState extends State<HomePage> {
           
           if (!isKeyboardVisible)
             Positioned(
-              bottom: 10,
+              bottom: 0,
               left: 0,
               right: 0,
-              child: GestureDetector(
-                key: _mascotKey,
-                onTap: () {
-                  themeNotifier.value = themeNotifier.value == ThemeMode.light 
-                      ? ThemeMode.dark 
-                      : ThemeMode.light;
-                  if (tutorialService.currentStep.value == 2) {
-                    tutorialService.nextStep();
-                  }
-                },
-                child: const WalkingCat(),
+              child: IgnorePointer(
+                ignoring: false, // User can still click mascot to change theme
+                child: GestureDetector(
+                  key: _mascotKey,
+                  onTap: () {
+                    themeNotifier.value = themeNotifier.value == ThemeMode.light 
+                        ? ThemeMode.dark 
+                        : ThemeMode.light;
+                    if (tutorialService.currentStep.value == 2) {
+                      tutorialService.nextStep();
+                    }
+                  },
+                  child: const SizedBox(
+                    height: 100,
+                    width: double.infinity,
+                    child: WalkingCat()
+                  ),
+                ),
               ),
             ),
 
