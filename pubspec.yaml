@@ -1,0 +1,43 @@
+name: e_commerce_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.7
+  firebase_core: ^4.11.0
+  cloud_firestore: ^6.6.0
+  firebase_auth: ^6.5.4
+  lottie: ^3.1.2
+  cloudinary_public: ^0.23.1
+  google_sign_in: ^6.2.1
+  url_launcher: ^6.2.5
+  carousel_slider: ^5.0.0
+  dots_indicator: ^3.0.0
+  cached_network_image: ^3.3.0
+  http: ^1.1.0
+  package_info_plus: ^10.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "lib/Assets/icon.png"
+  adaptive_icon_background: "#ffffff" # You can change this color
+  adaptive_icon_foreground: "lib/Assets/icon.png"
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "574288772268",
+    "project_id": "e-commerceapp-9e009",
+    "storage_bucket": "e-commerceapp-9e009.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:574288772268:android:5f43e7e9d621f14a8af309",
+        "android_client_info": {
+          "package_name": "com.awais9024.ecommerceapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "574288772268-hc5uidfe6je3ctksh2v73ib32rg7jqi7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.awais9024.ecommerceapp",
+            "certificate_hash": "7476596f8de620270fd0d3a8cfb7908f71b695c6"
+          }
+        },
+        {
+          "client_id": "574288772268-asj3kv121b06d0kt0dbeu8sq0bu6g6oa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5Y-3K9ZEXg3_-lB4g6o332SY6cLYZkb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "574288772268-asj3kv121b06d0kt0dbeu8sq0bu6g6oa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
