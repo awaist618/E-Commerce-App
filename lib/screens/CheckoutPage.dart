@@ -4,6 +4,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:cloudinary_public/cloudinary_public.dart';
+import '../config.dart';
 import '../services/tutorial_service.dart';
 import '../widgets/tutorial_overlay.dart';
 
@@ -27,8 +28,8 @@ class _CheckoutPageState extends State<CheckoutPage> {
   bool _isLoading = false;
   bool _isInfoComplete = true;
 
-  final String cloudName = "dv6pxf0hh";
-  final String uploadPreset = "f4lxkbpv";
+  final String cloudName = AppConfig.cloudinaryCloudName;
+  final String uploadPreset = AppConfig.cloudinaryUploadPreset;
 
   @override
   void initState() {

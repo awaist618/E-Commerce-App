@@ -2,13 +2,15 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:flutter/foundation.dart';
 
+import '../config.dart';
+
 class EmailService {
   // To receive real emails, you need to sign up at https://www.emailjs.com/ (It's free)
   // After signing up, create a Email Service and a Template, then paste the IDs here:
   
-  static const String _serviceId = 'service_surkbyh';   // Updated from your EmailJS dashboard
-  static const String _templateId = 'template_k792ekc'; // Updated from your screenshot
-  static const String _publicKey = 'QPp4uNUIeECBTz0Hg';   // Final corrected Public Key from user text
+  static const String _serviceId = AppConfig.emailServiceId;   // Updated from your EmailJS dashboard
+  static const String _templateId = AppConfig.emailTemplateId; // Updated from your screenshot
+  static const String _publicKey = AppConfig.emailPublicKey;   // Final corrected Public Key from user text
 
   static Future<bool> sendRecoveryCode(String email, String code) async {
     // 1. Log to console for development

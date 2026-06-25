@@ -1,0 +1,10 @@
+class AppConfig {
+  static const String cloudinaryCloudName = "YOUR_CLOUD_NAME";
+  static const String cloudinaryUploadPreset = "YOUR_PRESET";
+  static const String adminEmail = "YOUR_ADMIN_EMAIL";
+
+  // EmailJS Configuration
+  static const String emailServiceId = 'YOUR_SERVICE_ID';
+  static const String emailTemplateId = 'YOUR_TEMPLATE_ID';
+  static const String emailPublicKey = 'YOUR_PUBLIC_KEY';
+}

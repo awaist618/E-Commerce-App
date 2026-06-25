@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'dart:math';
+import '../../config.dart';
 
 class ManageAdminsPage extends StatefulWidget {
   const ManageAdminsPage({super.key});
@@ -10,7 +11,7 @@ class ManageAdminsPage extends StatefulWidget {
 }
 
 class _ManageAdminsPageState extends State<ManageAdminsPage> {
-  final String mainAdminEmail = "at2544344@gmail.com";
+  final String mainAdminEmail = AppConfig.adminEmail;
   bool isMainAdmin = false;
 
   @override

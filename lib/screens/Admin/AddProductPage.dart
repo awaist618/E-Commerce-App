@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:cloudinary_public/cloudinary_public.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import '../../config.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../services/tutorial_service.dart';
 import '../../widgets/tutorial_overlay.dart';
@@ -24,8 +25,8 @@ class _AddProductPageState extends State<AddProductPage> {
   final List<XFile> _images = [];
   bool _isLoading = false;
 
-  final String cloudName = "dv6pxf0hh";
-  final String uploadPreset = "f4lxkbpv";
+  final String cloudName = AppConfig.cloudinaryCloudName;
+  final String uploadPreset = AppConfig.cloudinaryUploadPreset;
 
   @override
   void initState() {

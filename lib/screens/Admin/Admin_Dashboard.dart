@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:convert';
+import '../../config.dart';
 import '../../services/tutorial_service.dart';
 import '../../widgets/tutorial_overlay.dart';
 
@@ -412,7 +413,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
               }
               try {
                 if (isSuperAdmin) {
-                  final String mainEmail = "at2544344@gmail.com";
+                  final String mainEmail = AppConfig.adminEmail;
                   var q = await FirebaseFirestore.instance.collection('admins').where('username', isEqualTo: mainEmail).get();
                   if (q.docs.isNotEmpty) {
                     await q.docs.first.reference.update({'password': newPass});

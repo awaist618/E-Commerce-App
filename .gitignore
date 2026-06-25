@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Sensitive Files (Privacy & Security)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/config.dart
+.env
+*.jks
+*.keystore
+key.properties

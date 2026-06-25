@@ -3,6 +3,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:cloudinary_public/cloudinary_public.dart';
+import '../config.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'ProductDetailPage.dart';
@@ -312,8 +313,8 @@ class _MainPageState extends State<MainPage> with WidgetsBindingObserver {
     );
   }
 
-  final String cloudName = "dv6pxf0hh";
-  final String uploadPreset = "f4lxkbpv";
+  final String cloudName = AppConfig.cloudinaryCloudName;
+  final String uploadPreset = AppConfig.cloudinaryUploadPreset;
 
   Future<void> _updateProfilePicture() async {
     final ImagePicker picker = ImagePicker();

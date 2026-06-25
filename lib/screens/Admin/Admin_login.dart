@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:math';
 import 'dart:convert';
 import 'dart:async';
+import '../../config.dart';
 import '../../services/email_service.dart';
 
 class AdminLoginPage extends StatefulWidget {
@@ -21,7 +22,7 @@ class _AdminLoginPageState extends State<AdminLoginPage> {
   bool _isObscure = true;
   bool _isLoading = false;
   bool _rememberMe = true;
-  final String mainAdminEmail = "at2544344@gmail.com";
+  final String mainAdminEmail = AppConfig.adminEmail;
 
   @override
   void initState() {
